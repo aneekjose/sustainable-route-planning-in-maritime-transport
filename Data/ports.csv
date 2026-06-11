@@ -1,0 +1,9 @@
+start_port,end_port,route_file
+Kochi,Dubai,kochi_dubai.csv
+Dubai,Kochi,dubai_kochi.csv
+Kochi,Singapore,kochi_singapore.csv
+Singapore,Kochi,singapore_kochi.csv
+Mumbai,Dubai,mumbai_dubai.csv
+Dubai,Mumbai,dubai_mumbai.csv
+Colombo,Dubai,colombo_dubai.csv
+Colombo,Singapore,colombo_singapore.csv

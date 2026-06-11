@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_33c434efadc85ee05b3b49b97b73114c {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_33c434efadc85ee05b3b49b97b73114c" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_33c434efadc85ee05b3b49b97b73114c = L.map(
+                "map_33c434efadc85ee05b3b49b97b73114c",
+                {
+                    center: [17.168161103684792, 73.28047869541956],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a54a54dde0e89492333dee7a6e5595d2 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_a54a54dde0e89492333dee7a6e5595d2.addTo(map_33c434efadc85ee05b3b49b97b73114c);
+        
+    
+            var poly_line_b4aebc04c14f3278f1bbb35433a9d32b = L.polyline(
+                [[18.9, 72.8], [15.5, 73.8]],
+                {"bubblingMouseEvents": true, "color": "grey", "dashArray": "8,6", "dashOffset": null, "fill": false, "fillColor": "grey", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.7, "smoothFactor": 1.0, "stroke": true, "weight": 3}
+            ).addTo(map_33c434efadc85ee05b3b49b97b73114c);
+        
+    
+            poly_line_b4aebc04c14f3278f1bbb35433a9d32b.bindTooltip(
+                `<div>
+                     Baseline: fuel=24233.0 kg, time=15.1 h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var poly_line_24c20a88682c01111217b64d9438e66f = L.polyline(
+                [[18.9, 72.8], [17.940144458689602, 73.01671124085776], [17.600612778251403, 73.14058387090812], [16.939615456911014, 73.32923901423811], [16.128593928256713, 73.59633804651337], [15.5, 73.8]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 4}
+            ).addTo(map_33c434efadc85ee05b3b49b97b73114c);
+        
+    
+            poly_line_24c20a88682c01111217b64d9438e66f.bindTooltip(
+                `<div>
+                     Optimized: fuel=24135.8 kg, time=15.1 h
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_9f0cb69dd46b14cf5badcd2d9e99acd6 = L.marker(
+                [18.9, 72.8],
+                {
+}
+            ).addTo(map_33c434efadc85ee05b3b49b97b73114c);
+        
+    
+            var icon_b183cd5a2011a03b87e68b51c7ec95c9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "play",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0be421bc63cc0d404a0940f31256d0b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_712eef7f01eda5d8ce891c59eac2497e = $(`<div id="html_712eef7f01eda5d8ce891c59eac2497e" style="width: 100.0%; height: 100.0%;">Start<br>18.9000,72.8000</div>`)[0];
+                popup_0be421bc63cc0d404a0940f31256d0b0.setContent(html_712eef7f01eda5d8ce891c59eac2497e);
+            
+        
+
+        marker_9f0cb69dd46b14cf5badcd2d9e99acd6.bindPopup(popup_0be421bc63cc0d404a0940f31256d0b0)
+        ;
+
+        
+    
+    
+                marker_9f0cb69dd46b14cf5badcd2d9e99acd6.setIcon(icon_b183cd5a2011a03b87e68b51c7ec95c9);
+            
+    
+            var marker_0cb4ce19916e594f8d3386bd7505cf55 = L.marker(
+                [15.5, 73.8],
+                {
+}
+            ).addTo(map_33c434efadc85ee05b3b49b97b73114c);
+        
+    
+            var icon_2ff892c88d2d0526e617ec8aa07b6de8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "stop",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f3c39a139f94342ca3dea14de7489c73 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f36d5bff5363932b0b03a3c0bf41433c = $(`<div id="html_f36d5bff5363932b0b03a3c0bf41433c" style="width: 100.0%; height: 100.0%;">End<br>15.5000,73.8000</div>`)[0];
+                popup_f3c39a139f94342ca3dea14de7489c73.setContent(html_f36d5bff5363932b0b03a3c0bf41433c);
+            
+        
+
+        marker_0cb4ce19916e594f8d3386bd7505cf55.bindPopup(popup_f3c39a139f94342ca3dea14de7489c73)
+        ;
+
+        
+    
+    
+                marker_0cb4ce19916e594f8d3386bd7505cf55.setIcon(icon_2ff892c88d2d0526e617ec8aa07b6de8);
+            
+    
+            var circle_marker_0caaae83996c95473c661032b5ea3f03 = L.circleMarker(
+                [17.940144458689602, 73.01671124085776],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_33c434efadc85ee05b3b49b97b73114c);
+        
+    
+        var popup_4220036960fc4457eca23714a0d0eece = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0459184608012a8399bf22c7ba058593 = $(`<div id="html_0459184608012a8399bf22c7ba058593" style="width: 100.0%; height: 100.0%;">WP 1: 17.9401,73.0167</div>`)[0];
+                popup_4220036960fc4457eca23714a0d0eece.setContent(html_0459184608012a8399bf22c7ba058593);
+            
+        
+
+        circle_marker_0caaae83996c95473c661032b5ea3f03.bindPopup(popup_4220036960fc4457eca23714a0d0eece)
+        ;
+
+        
+    
+    
+            var circle_marker_475d802ed2c5c1614b24b64e5897309f = L.circleMarker(
+                [17.600612778251403, 73.14058387090812],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_33c434efadc85ee05b3b49b97b73114c);
+        
+    
+        var popup_74d0c56290afa833a3c73a32783ceff0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_65d63eee9498acc08c5014d3bf4ec32f = $(`<div id="html_65d63eee9498acc08c5014d3bf4ec32f" style="width: 100.0%; height: 100.0%;">WP 2: 17.6006,73.1406</div>`)[0];
+                popup_74d0c56290afa833a3c73a32783ceff0.setContent(html_65d63eee9498acc08c5014d3bf4ec32f);
+            
+        
+
+        circle_marker_475d802ed2c5c1614b24b64e5897309f.bindPopup(popup_74d0c56290afa833a3c73a32783ceff0)
+        ;
+
+        
+    
+    
+            var circle_marker_351a9760c3412edb1e2cb679f0ea96a7 = L.circleMarker(
+                [16.939615456911014, 73.32923901423811],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_33c434efadc85ee05b3b49b97b73114c);
+        
+    
+        var popup_c40f3ca725b1151265ccb100cca724ca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a04e951de0cc07f263f27542cf1ea583 = $(`<div id="html_a04e951de0cc07f263f27542cf1ea583" style="width: 100.0%; height: 100.0%;">WP 3: 16.9396,73.3292</div>`)[0];
+                popup_c40f3ca725b1151265ccb100cca724ca.setContent(html_a04e951de0cc07f263f27542cf1ea583);
+            
+        
+
+        circle_marker_351a9760c3412edb1e2cb679f0ea96a7.bindPopup(popup_c40f3ca725b1151265ccb100cca724ca)
+        ;
+
+        
+    
+    
+            var circle_marker_ef518d5de80766cd31ba78f1d6df4b37 = L.circleMarker(
+                [16.128593928256713, 73.59633804651337],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.9, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4, "stroke": true, "weight": 3}
+            ).addTo(map_33c434efadc85ee05b3b49b97b73114c);
+        
+    
+        var popup_a7b7bd3aa92f13665a03cb0c59e449bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d789bff5db25ea1fd947b68df48a87e = $(`<div id="html_4d789bff5db25ea1fd947b68df48a87e" style="width: 100.0%; height: 100.0%;">WP 4: 16.1286,73.5963</div>`)[0];
+                popup_a7b7bd3aa92f13665a03cb0c59e449bf.setContent(html_4d789bff5db25ea1fd947b68df48a87e);
+            
+        
+
+        circle_marker_ef518d5de80766cd31ba78f1d6df4b37.bindPopup(popup_a7b7bd3aa92f13665a03cb0c59e449bf)
+        ;
+
+        
+    
+    
+            var marker_f435285d43167b483119d1341b78f2b5 = L.marker(
+                [17.168161103684792, 73.28047869541956],
+                {
+}
+            ).addTo(map_33c434efadc85ee05b3b49b97b73114c);
+        
+    
+            var div_icon_993fdb62ef293fecb0374396fc155382 = L.divIcon({
+  "html": "\u003cdiv style=\"font-size:14px; background:white; padding:6px; border-radius:6px\"\u003e\n    \u003ch4\u003eRoute Summary\u003c/h4\u003e\n    \u003cul\u003e\n      \u003cli\u003eBaseline fuel: 24233.0 kg\u003c/li\u003e\n      \u003cli\u003eOptimized fuel: 24135.8 kg\u003c/li\u003e\n      \u003cli\u003eFuel saved: 0.40%\u003c/li\u003e\n      \u003cli\u003eBaseline time: 15.15 h\u003c/li\u003e\n      \u003cli\u003eOptimized time: 15.08 h\u003c/li\u003e\n      \u003cli\u003eOptimized CO2: 75158.9 kg\u003c/li\u003e\n    \u003c/ul\u003e\n    \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_f435285d43167b483119d1341b78f2b5.setIcon(div_icon_993fdb62ef293fecb0374396fc155382);
+            
+</script>
+</html>

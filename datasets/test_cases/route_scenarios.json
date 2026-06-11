@@ -1,0 +1,94 @@
+{
+    "test_scenarios": [
+        {
+            "id": 1,
+            "name": "Short Route - Mumbai to Goa",
+            "description": "Coastal route along western India",
+            "origin": {
+                "latitude": 18.9388,
+                "longitude": 72.8354,
+                "name": "Mumbai Port"
+            },
+            "destination": {
+                "latitude": 15.2993,
+                "longitude": 74.1240,
+                "name": "Goa Port"
+            },
+            "distance_km": 450,
+            "vessel_type": "cargo",
+            "expected_conditions": "moderate"
+        },
+        {
+            "id": 2,
+            "name": "Medium Route - Chennai to Colombo",
+            "description": "Cross-sea route to Sri Lanka",
+            "origin": {
+                "latitude": 13.0827,
+                "longitude": 80.2707,
+                "name": "Chennai Port"
+            },
+            "destination": {
+                "latitude": 6.9271,
+                "longitude": 79.8612,
+                "name": "Colombo Port"
+            },
+            "distance_km": 750,
+            "vessel_type": "container",
+            "expected_conditions": "moderate"
+        },
+        {
+            "id": 3,
+            "name": "Long Route - Mumbai to Maldives",
+            "description": "Long-distance oceanic route",
+            "origin": {
+                "latitude": 18.9388,
+                "longitude": 72.8354,
+                "name": "Mumbai Port"
+            },
+            "destination": {
+                "latitude": 4.1755,
+                "longitude": 73.5093,
+                "name": "Male, Maldives"
+            },
+            "distance_km": 1650,
+            "vessel_type": "container",
+            "expected_conditions": "moderate"
+        },
+        {
+            "id": 4,
+            "name": "Coastal Route - Kochi to Mangalore",
+            "description": "Short coastal navigation",
+            "origin": {
+                "latitude": 9.9312,
+                "longitude": 76.2673,
+                "name": "Kochi Port"
+            },
+            "destination": {
+                "latitude": 12.9141,
+                "longitude": 74.8560,
+                "name": "Mangalore Port"
+            },
+            "distance_km": 350,
+            "vessel_type": "fishing",
+            "expected_conditions": "calm"
+        },
+        {
+            "id": 5,
+            "name": "Diagonal Route - Mumbai to Chennai",
+            "description": "Cross-peninsula route",
+            "origin": {
+                "latitude": 18.9388,
+                "longitude": 72.8354,
+                "name": "Mumbai Port"
+            },
+            "destination": {
+                "latitude": 13.0827,
+                "longitude": 80.2707,
+                "name": "Chennai Port"
+            },
+            "distance_km": 1350,
+            "vessel_type": "cargo",
+            "expected_conditions": "moderate"
+        }
+    ]
+}

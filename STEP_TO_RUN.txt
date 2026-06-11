@@ -1,0 +1,150 @@
+Run Route Optimization
+
+Execute
+
+python ga_route_optimizer.py
+Select Vessel Type
+
+Example
+
+1. Cargo Ship
+2. Container Ship
+3. Passenger Ship
+4. Fishing Vessel
+5. Custom
+
+Enter choice 1
+Select Route
+
+Example
+
+Start Port Kochi
+Destination Port Dubai
+Optimization Settings
+Population Size [80]
+Generations [200]
+
+Press ENTER to use defaults.
+
+Example Output
+Baseline Fuel  246835 kg
+
+[Gen 0] Best Fuel = 246386
+[Gen 10] Best Fuel = 245169
+...
+
+Optimization Complete
+
+Fuel 241567 kg
+CO2  752239 kg
+Time 149.97 hr
+Distance 3868 km
+Generated Files
+
+After optimization
+
+best_route.csv
+
+Contains optimized route coordinates.
+
+Example
+
+lat,lon
+9.9312,76.2673
+10.42,75.70
+...
+25.2048,55.2708
+best_history.csv
+
+Contains convergence history.
+
+Example
+
+generation,fuel
+0,246386
+1,246225
+...
+Step 4 Generate Route Visualization
+
+Run
+
+python map_visualizer.py
+Select Route
+
+Example
+
+1. Kochi
+2. Dubai
+3. Mumbai
+4. Singapore
+5. Colombo
+
+Select Start Port Number 1
+Select Destination Port Number 2
+Output
+route_comparison.html
+
+Open the file in a web browser.
+
+Map Features
+
+Blue Route
+
+Existing ship route
+
+Red Route
+
+Optimized route
+
+Green Marker
+
+Start Port
+
+Red Marker
+
+Destination Port
+Data Sources
+ERA5
+
+European Centre for Medium-Range Weather Forecasts (ECMWF)
+
+Variables
+
+Wind Speed
+Wind Direction
+Significant Wave Height
+Wave Direction
+Wave Period
+HYCOM
+
+Hybrid Coordinate Ocean Model
+
+Variables
+
+Ocean Current U Component
+Ocean Current V Component
+Optimization Method
+
+Genetic Algorithm
+
+Features
+
+Elitism
+Tournament Selection
+Crossover
+Adaptive Mutation
+Early Stopping
+Fitness Cache
+
+Objective
+
+Minimize Fuel Consumption
+Future Enhancements
+AIS-based real ship routes
+Dynamic weather forecasting
+NSGA-II Multi-objective optimization
+Risk-aware routing
+Land-mask constraints
+Real-time route updates
+Interactive dashboard
+Vessel tracking animation

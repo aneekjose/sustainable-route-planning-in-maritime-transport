@@ -1,0 +1,52 @@
+{
+  "timestamp": "2026-01-31T10:19:04.064581",
+  "bbox": [
+    20,
+    5,
+    60,
+    80
+  ],
+  "results": [
+    {
+      "algorithm": "Baseline (Straight Line)",
+      "scenario_id": 1,
+      "scenario_name": "Short Route - Mumbai to Goa",
+      "success": true,
+      "total_fuel_kg": 26363.764526797728,
+      "total_co2_kg": 82096.76273644812,
+      "total_time_h": 16.47735282924858,
+      "num_waypoints": 0,
+      "computation_time_s": 0.010324716567993164,
+      "vessel_type": "cargo"
+    },
+    {
+      "algorithm": "Genetic Algorithm",
+      "scenario_id": 1,
+      "scenario_name": "Short Route - Mumbai to Goa",
+      "success": true,
+      "total_fuel_kg": 26363.931043262062,
+      "total_co2_kg": 82097.28126871807,
+      "total_time_h": 16.47745690203879,
+      "num_waypoints": 4,
+      "computation_time_s": 0,
+      "vessel_type": "cargo",
+      "generations": 31,
+      "baseline_fuel_kg": 26363.764526797728,
+      "fuel_savings_pct": -0.0006316111045723608
+    },
+    {
+      "algorithm": "PSO",
+      "scenario_id": 1,
+      "scenario_name": "Short Route - Mumbai to Goa",
+      "success": true,
+      "total_fuel_kg": 41119.55256465024,
+      "total_co2_kg": 128046.28668632086,
+      "total_time_h": 25.64784088110691,
+      "num_waypoints": 4,
+      "computation_time_s": 41.366901874542236,
+      "vessel_type": "cargo",
+      "iterations": 50,
+      "swarm_size": 30
+    }
+  ]
+}

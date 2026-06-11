@@ -1,0 +1,16 @@
+{
+  "scenario": "moderate",
+  "generation_method": {
+    "wind": "Weibull distribution with spatial smoothing",
+    "waves": "Rayleigh distribution with spatial smoothing",
+    "currents": "Gaussian distribution with spatial smoothing"
+  },
+  "statistics": {
+    "wind_speed_mean": 6.165244511012676,
+    "wind_speed_std": 0.4409610952706952,
+    "wave_height_mean": 1.9004906503012902,
+    "wave_height_std": 0.12857804374335696,
+    "current_speed_mean": 0.03851136780523179,
+    "current_speed_std": 0.02035002810361103
+  }
+}

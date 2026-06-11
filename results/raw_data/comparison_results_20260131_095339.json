@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-01-31T09:53:39.268444",
+  "bbox": [
+    20,
+    5,
+    60,
+    80
+  ],
+  "results": [
+    {
+      "algorithm": "Baseline (Straight Line)",
+      "scenario_id": 1,
+      "scenario_name": "Short Route - Mumbai to Goa",
+      "success": true,
+      "total_fuel_kg": 26363.764526797728,
+      "total_co2_kg": 82096.76273644812,
+      "total_time_h": 16.47735282924858,
+      "num_waypoints": 0,
+      "computation_time_s": 0.012583732604980469,
+      "vessel_type": "cargo"
+    },
+    {
+      "algorithm": "Genetic Algorithm",
+      "scenario_id": 1,
+      "scenario_name": "Short Route - Mumbai to Goa",
+      "success": true,
+      "total_fuel_kg": 26363.931043262062,
+      "total_co2_kg": 82097.28126871807,
+      "total_time_h": 16.47745690203879,
+      "num_waypoints": 4,
+      "computation_time_s": 0,
+      "vessel_type": "cargo",
+      "generations": 31,
+      "baseline_fuel_kg": 26363.764526797728,
+      "fuel_savings_pct": -0.0006316111045723608
+    },
+    {
+      "algorithm": "Dijkstra",
+      "scenario_id": 1,
+      "scenario_name": "Short Route - Mumbai to Goa",
+      "success": true,
+      "total_fuel_kg": 28072.055277237818,
+      "total_co2_kg": 89899.52995140689,
+      "total_time_h": 18.037096192417764,
+      "num_waypoints": 25,
+      "computation_time_s": 43.98057413101196,
+      "vessel_type": "cargo",
+      "nodes_expanded": 1582,
+      "grid_resolution": 0.15
+    },
+    {
+      "algorithm": "A*",
+      "scenario_id": 1,
+      "scenario_name": "Short Route - Mumbai to Goa",
+      "success": true,
+      "total_fuel_kg": 28072.055277237818,
+      "total_co2_kg": 89899.52995140689,
+      "total_time_h": 18.037096192417764,
+      "num_waypoints": 25,
+      "computation_time_s": 3.994410514831543,
+      "vessel_type": "cargo",
+      "nodes_expanded": 160,
+      "grid_resolution": 0.15
+    },
+    {
+      "algorithm": "PSO",
+      "scenario_id": 1,
+      "scenario_name": "Short Route - Mumbai to Goa",
+      "success": true,
+      "total_fuel_kg": 41119.55256465024,
+      "total_co2_kg": 128046.28668632086,
+      "total_time_h": 25.64784088110691,
+      "num_waypoints": 4,
+      "computation_time_s": 42.67612028121948,
+      "vessel_type": "cargo",
+      "iterations": 50,
+      "swarm_size": 30
+    }
+  ]
+}
